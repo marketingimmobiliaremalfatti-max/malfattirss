@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:41:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:48:18 +0000</lastBuildDate>
     <item>
       <title>Appartamento in vendita Arrone</title>
       <link>https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Arrone-T413.aspx</link>
@@ -375,29 +375,6 @@ Per maggiori informazioni o per fissare una visita, non esitare a contattarci. S
 Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T416.aspx#r0</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/416.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 12 Nov 2026 16:39:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appartamento in vendita Rieti</title>
-      <link>https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T339.aspx</link>
-      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/339.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
-Prezzo: € 58.000&lt;br/&gt;
-Superficie: 70 mq&lt;br/&gt;
-Camere: 2&lt;br/&gt;
-Bagni: 1&lt;br/&gt;
-&lt;br/&gt;
-DESCRIZIONE:&lt;br/&gt;
-Nel cuore di Rieti, proponiamo in vendita un appartamento di 70 mq situato al primo e ultimo piano di un piccolo edificio, in buono stato di conservazione e pronto per essere abitato.&lt;br/&gt;
-&lt;br/&gt;
-La soluzione si compone di due camere da letto, un bagno e spazi abitativi che garantiscono una distribuzione funzionale per una coppia o una piccola famiglia. Il riscaldamento autonomo consente una gestione indipendente dei consumi, offrendo un ulteriore elemento di comfort nella quotidianità.&lt;br/&gt;
-&lt;br/&gt;
-Un'opportunità interessante per chi cerca una prima casa o un investimento nel centro di Rieti, a un prezzo accessibile e in una posizione comoda rispetto ai principali servizi della città.&lt;br/&gt;
-&lt;br/&gt;
-Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
-&lt;br/&gt;
-Immobiliare Malfatti</description>
-      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T339.aspx#r0</guid>
-      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/339.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 12 Nov 2026 16:39:16 +0000</pubDate>
     </item>
     <item>
@@ -859,6 +836,29 @@ Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Contigliano-T330.aspx#r1</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/330.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 28 Nov 2026 16:41:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Appartamento in vendita Rieti</title>
+      <link>https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T339.aspx</link>
+      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/339.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
+Prezzo: € 58.000&lt;br/&gt;
+Superficie: 70 mq&lt;br/&gt;
+Camere: 2&lt;br/&gt;
+Bagni: 1&lt;br/&gt;
+&lt;br/&gt;
+DESCRIZIONE:&lt;br/&gt;
+Nel cuore di Rieti, proponiamo in vendita un appartamento di 70 mq situato al primo e ultimo piano di un piccolo edificio, in buono stato di conservazione e pronto per essere abitato.&lt;br/&gt;
+&lt;br/&gt;
+La soluzione si compone di due camere da letto, un bagno e spazi abitativi che garantiscono una distribuzione funzionale per una coppia o una piccola famiglia. Il riscaldamento autonomo consente una gestione indipendente dei consumi, offrendo un ulteriore elemento di comfort nella quotidianità.&lt;br/&gt;
+&lt;br/&gt;
+Un'opportunità interessante per chi cerca una prima casa o un investimento nel centro di Rieti, a un prezzo accessibile e in una posizione comoda rispetto ai principali servizi della città.&lt;br/&gt;
+&lt;br/&gt;
+Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
+&lt;br/&gt;
+Immobiliare Malfatti</description>
+      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T339.aspx#r1</guid>
+      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/339.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 29 Nov 2026 16:48:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
