@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:42:18 +0000</lastBuildDate>
     <item>
       <title>Appartamento in vendita Arrone</title>
       <link>https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Arrone-T413.aspx</link>
@@ -180,29 +180,6 @@ Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T503.aspx#r3</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/503.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 15:58:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Villa in vendita Rocca Sinibalda</title>
-      <link>https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rocca-Sinibalda-T442.aspx</link>
-      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/442.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
-Prezzo: € 149.000&lt;br/&gt;
-Superficie: 133 mq&lt;br/&gt;
-Camere: 3&lt;br/&gt;
-Bagni: 2&lt;br/&gt;
-&lt;br/&gt;
-DESCRIZIONE:&lt;br/&gt;
-Nel suggestivo borgo di Rocca Sinibalda, immerso nel cuore della Sabina reatina, proponiamo in vendita una villa indipendente di 133 mq, sviluppata su due livelli, in buono stato di conservazione.&lt;br/&gt;
-&lt;br/&gt;
-La proprietà dispone di tre camere da letto, due bagni e una cucina semi-abitabile, garantendo una distribuzione degli spazi adatta a una famiglia. Due balconi completano la soluzione abitativa, offrendo scorci sul paesaggio circostante. Il riscaldamento è di tipo centralizzato.&lt;br/&gt;
-&lt;br/&gt;
-Un'opportunità interessante per chi desidera una residenza principale o una casa di villeggiatura in un contesto autentico e panoramico dell'entroterra laziale, proposta a un prezzo competitivo di € 149.000.&lt;br/&gt;
-&lt;br/&gt;
-Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
-&lt;br/&gt;
-Immobiliare Malfatti</description>
-      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rocca-Sinibalda-T442.aspx#r0</guid>
-      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/442.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 12 Nov 2026 16:39:16 +0000</pubDate>
     </item>
     <item>
       <title>Villa in vendita Rieti</title>
@@ -859,6 +836,29 @@ Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T441.aspx#r1</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/441.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 03 Dec 2026 09:56:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Villa in vendita Rocca Sinibalda</title>
+      <link>https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rocca-Sinibalda-T442.aspx</link>
+      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/442.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
+Prezzo: € 149.000&lt;br/&gt;
+Superficie: 133 mq&lt;br/&gt;
+Camere: 3&lt;br/&gt;
+Bagni: 2&lt;br/&gt;
+&lt;br/&gt;
+DESCRIZIONE:&lt;br/&gt;
+Nel suggestivo borgo di Rocca Sinibalda, immerso nel cuore della Sabina reatina, proponiamo in vendita una villa indipendente di 133 mq, sviluppata su due livelli, in buono stato di conservazione.&lt;br/&gt;
+&lt;br/&gt;
+La proprietà dispone di tre camere da letto, due bagni e una cucina semi-abitabile, garantendo una distribuzione degli spazi adatta a una famiglia. Due balconi completano la soluzione abitativa, offrendo scorci sul paesaggio circostante. Il riscaldamento è di tipo centralizzato.&lt;br/&gt;
+&lt;br/&gt;
+Un'opportunità interessante per chi desidera una residenza principale o una casa di villeggiatura in un contesto autentico e panoramico dell'entroterra laziale, proposta a un prezzo competitivo di € 149.000.&lt;br/&gt;
+&lt;br/&gt;
+Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
+&lt;br/&gt;
+Immobiliare Malfatti</description>
+      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rocca-Sinibalda-T442.aspx#r1</guid>
+      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/442.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 16:42:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
