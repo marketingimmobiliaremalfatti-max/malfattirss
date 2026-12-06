@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:53:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:53:20 +0000</lastBuildDate>
     <item>
       <title>Appartamento in vendita Arrone</title>
       <link>https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Arrone-T413.aspx</link>
@@ -180,29 +180,6 @@ Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T503.aspx#r3</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/503.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 11 Nov 2026 15:58:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Villa in vendita Rieti</title>
-      <link>https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T502.aspx</link>
-      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/502.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
-Prezzo: € 298.000&lt;br/&gt;
-Superficie: 230 mq&lt;br/&gt;
-Camere: 4&lt;br/&gt;
-Bagni: 2&lt;br/&gt;
-&lt;br/&gt;
-DESCRIZIONE:&lt;br/&gt;
-A pochi passi da Rieti, proponiamo in vendita una villa indipendente di 230 mq, sviluppata su due livelli, in uno stato interno buono e pronta ad accogliere una famiglia numerosa o chi desidera ampi spazi a disposizione.&lt;br/&gt;
-&lt;br/&gt;
-La distribuzione interna offre quattro camere da letto, una cucina abitabile e due bagni, garantendo una pianta generosa e funzionale. Completa la proprietà un balcone, ideale per godere di momenti di relax all'aria aperta. Il riscaldamento autonomo assicura comfort e indipendenza nella gestione delle spese.&lt;br/&gt;
-&lt;br/&gt;
-Costruita nell'anno 2000, la villa si presenta in condizioni soddisfacenti e rappresenta una soluzione concreta per chi cerca una residenza principale spaziosa nei pressi del capoluogo reatino, a un prezzo competitivo di 298.000 euro.&lt;br/&gt;
-&lt;br/&gt;
-Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
-&lt;br/&gt;
-Immobiliare Malfatti</description>
-      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T502.aspx#r0</guid>
-      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/502.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 12 Nov 2026 16:39:16 +0000</pubDate>
     </item>
     <item>
       <title>Appartamento in vendita Rieti</title>
@@ -859,6 +836,29 @@ Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Rustico---Casale-in-vendita-roma-Rieti-T451.aspx#r1</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/451.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 05 Dec 2026 16:53:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Villa in vendita Rieti</title>
+      <link>https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T502.aspx</link>
+      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/502.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
+Prezzo: € 298.000&lt;br/&gt;
+Superficie: 230 mq&lt;br/&gt;
+Camere: 4&lt;br/&gt;
+Bagni: 2&lt;br/&gt;
+&lt;br/&gt;
+DESCRIZIONE:&lt;br/&gt;
+A pochi passi da Rieti, proponiamo in vendita una villa indipendente di 230 mq, sviluppata su due livelli, in uno stato interno buono e pronta ad accogliere una famiglia numerosa o chi desidera ampi spazi a disposizione.&lt;br/&gt;
+&lt;br/&gt;
+La distribuzione interna offre quattro camere da letto, una cucina abitabile e due bagni, garantendo una pianta generosa e funzionale. Completa la proprietà un balcone, ideale per godere di momenti di relax all'aria aperta. Il riscaldamento autonomo assicura comfort e indipendenza nella gestione delle spese.&lt;br/&gt;
+&lt;br/&gt;
+Costruita nell'anno 2000, la villa si presenta in condizioni soddisfacenti e rappresenta una soluzione concreta per chi cerca una residenza principale spaziosa nei pressi del capoluogo reatino, a un prezzo competitivo di 298.000 euro.&lt;br/&gt;
+&lt;br/&gt;
+Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
+&lt;br/&gt;
+Immobiliare Malfatti</description>
+      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T502.aspx#r1</guid>
+      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/502.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 06 Dec 2026 16:53:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
