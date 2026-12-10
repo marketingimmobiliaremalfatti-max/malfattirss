@@ -37,7 +37,10 @@ BASE_URL = "https://www.immobiliaremalfatti.it/"
 PAGES_BASE_URL = "https://marketingimmobiliaremalfatti-max.github.io/malfattirss/"
 
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY")
-ANTHROPIC_MODEL = "claude-sonnet-4-6"
+# Sonnet 5 e 5.5 ragionano prima di rispondere e il ragionamento consuma max_tokens:
+# con 400 il testo poteva uscire tagliato o vuoto. La lunghezza la decide il prompt.
+ANTHROPIC_MODEL = "claude-sonnet-5-5"
+ANTHROPIC_MAX_TOKENS = 4000
 
 AGENCY_NAME = "Immobiliare Malfatti"
 
@@ -330,7 +333,7 @@ Dati tecnici disponibili: {raw_description}"""
             },
             json={
                 "model": ANTHROPIC_MODEL,
-                "max_tokens": 400,
+                "max_tokens": ANTHROPIC_MAX_TOKENS,
                 "messages": [{"role": "user", "content": prompt}],
             },
             timeout=30,
