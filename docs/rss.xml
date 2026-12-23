@@ -7,32 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:38:51 +0000</lastBuildDate>
-    <item>
-      <title>Villa in vendita Rieti</title>
-      <link>https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T401.aspx</link>
-      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/401.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
-Prezzo: € 239.000&lt;br/&gt;
-Superficie: 150 mq&lt;br/&gt;
-Camere: 3&lt;br/&gt;
-Bagni: 3&lt;br/&gt;
-&lt;br/&gt;
-DESCRIZIONE:&lt;br/&gt;
-A Rieti, proponiamo in vendita una villa indipendente sviluppata su due livelli, per una superficie complessiva di 150 mq. Realizzata nel 1985 e mantenuta in buono stato, rappresenta una soluzione abitativa completa e funzionale per chi cerca spazio e autonomia.&lt;br/&gt;
-&lt;br/&gt;
-La distribuzione interna si articola su piano terra e primo piano, con tre camere da letto, un cucinotto e tre bagni: una configurazione generosa, adatta a una famiglia che desidera comfort e praticità nella vita quotidiana. La presenza di un terrazzo arricchisce ulteriormente la proprietà, offrendo uno spazio esterno godibile in ogni stagione.&lt;br/&gt;
-&lt;br/&gt;
-Il riscaldamento è di tipo autonomo, garanzia di piena gestione delle spese energetiche, cui si aggiungono spese condominiali contenute pari a soli 120 euro mensili. La classe energetica è G, con un IPE di 312,35 kWh/mqa.&lt;br/&gt;
-&lt;br/&gt;
-Un'opportunità interessante per chi cerca una casa indipendente nel territorio reatino, a un prezzo di 239.000 euro, con la possibilità di personalizzarla secondo le proprie esigenze.&lt;br/&gt;
-&lt;br/&gt;
-Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
-&lt;br/&gt;
-Immobiliare Malfatti</description>
-      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T401.aspx#r1</guid>
-      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/401.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 01 Nov 2026 14:50:30 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 15:36:46 +0000</lastBuildDate>
     <item>
       <title>Appartamento in vendita Rieti</title>
       <link>https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Rieti-T305.aspx</link>
@@ -838,6 +813,31 @@ Immobiliare Malfatti</description>
       <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Appartamento-in-vendita-roma-Greccio-T320.aspx#r3</guid>
       <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/320.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 15:38:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Villa in vendita Rieti</title>
+      <link>https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T401.aspx</link>
+      <description>&lt;img src="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/401.jpg" /&gt;&lt;br/&gt;CARATTERISTICHE PRINCIPALI:&lt;br/&gt;
+Prezzo: € 239.000&lt;br/&gt;
+Superficie: 150 mq&lt;br/&gt;
+Camere: 3&lt;br/&gt;
+Bagni: 3&lt;br/&gt;
+&lt;br/&gt;
+DESCRIZIONE:&lt;br/&gt;
+A Rieti, proponiamo in vendita una villa indipendente sviluppata su due livelli, per una superficie complessiva di 150 mq. Realizzata nel 1985 e mantenuta in buono stato, rappresenta una soluzione abitativa completa e funzionale per chi cerca spazio e autonomia.&lt;br/&gt;
+&lt;br/&gt;
+La distribuzione interna si articola su piano terra e primo piano, con tre camere da letto, un cucinotto e tre bagni: una configurazione generosa, adatta a una famiglia che desidera comfort e praticità nella vita quotidiana. La presenza di un terrazzo arricchisce ulteriormente la proprietà, offrendo uno spazio esterno godibile in ogni stagione.&lt;br/&gt;
+&lt;br/&gt;
+Il riscaldamento è di tipo autonomo, garanzia di piena gestione delle spese energetiche, cui si aggiungono spese condominiali contenute pari a soli 120 euro mensili. La classe energetica è G, con un IPE di 312,35 kWh/mqa.&lt;br/&gt;
+&lt;br/&gt;
+Un'opportunità interessante per chi cerca una casa indipendente nel territorio reatino, a un prezzo di 239.000 euro, con la possibilità di personalizzarla secondo le proprie esigenze.&lt;br/&gt;
+&lt;br/&gt;
+Per maggiori informazioni o per fissare una visita, non esitare a contattarci. Saremo felici di accompagnarti nella scoperta di questa proprietà.&lt;br/&gt;
+&lt;br/&gt;
+Immobiliare Malfatti</description>
+      <guid isPermaLink="false">https://www.immobiliaremalfatti.it/Villa-in-vendita-roma-Rieti-T401.aspx#r2</guid>
+      <enclosure url="https://marketingimmobiliaremalfatti-max.github.io/malfattirss/images/401.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 15:36:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
